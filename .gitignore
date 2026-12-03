@@ -1,0 +1,7 @@
+# Datos generados al ejecutar el reto: no se versionan.
+datos/pedidos.json
+datos/clientes.csv
+datos/prueba_hito_2.json
+datos/prueba_hito_2.csv
+__pycache__/
+*.pyc

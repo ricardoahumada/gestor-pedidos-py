@@ -1,0 +1,42 @@
+[
+  {
+    "id": "P001",
+    "cliente": {
+      "nombre": "Ana",
+      "email": "ana@correo.es",
+      "ciudad": "Sevilla"
+    },
+    "lineas": [
+      {
+        "producto": "Camiseta",
+        "precio": 19.95,
+        "cantidad": 2
+      },
+      {
+        "producto": "Teclado",
+        "precio": 89.99,
+        "cantidad": 1
+      },
+      {
+        "producto": "Raton",
+        "precio": 45.0,
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "id": "P002",
+    "cliente": {
+      "nombre": "Luis",
+      "email": "luis@correo.es",
+      "ciudad": "Madrid"
+    },
+    "lineas": [
+      {
+        "producto": "Monitor",
+        "precio": 120.0,
+        "cantidad": 1
+      }
+    ]
+  }
+]
