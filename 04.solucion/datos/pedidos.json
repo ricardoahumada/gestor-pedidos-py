@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P001",
+    "cliente": {
+      "nombre": "Ana",
+      "email": "ana@example.com",
+      "ciudad": "Sevilla"
+    },
+    "lineas": [
+      {
+        "producto": "Teclado",
+        "precio": 89.99,
+        "cantidad": 1
+      },
+      {
+        "producto": "Raton",
+        "precio": 45.0,
+        "cantidad": 2
+      }
+    ]
+  },
+  {
+    "id": "P002",
+    "cliente": {
+      "nombre": "Luis",
+      "email": "luis@example.com",
+      "ciudad": "Madrid"
+    },
+    "lineas": [
+      {
+        "producto": "Monitor",
+        "precio": 199.0,
+        "cantidad": 1
+      }
+    ]
+  }
+]

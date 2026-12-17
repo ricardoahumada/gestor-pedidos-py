@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/gestion_pedidos/__init__.py
+src/gestion_pedidos/__main__.py
+src/gestion_pedidos/consola.py
+src/gestion_pedidos/modelos.py
+src/gestion_pedidos/servicios.py
+src/gestion_pedidos.egg-info/PKG-INFO
+src/gestion_pedidos.egg-info/SOURCES.txt
+src/gestion_pedidos.egg-info/dependency_links.txt
+src/gestion_pedidos.egg-info/top_level.txt
