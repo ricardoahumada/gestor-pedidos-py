@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: gestion-saludos
+Version: 0.1.0
+Summary: Mini-gestor de saludos del curso Python Basics
+Requires-Python: >=3.12

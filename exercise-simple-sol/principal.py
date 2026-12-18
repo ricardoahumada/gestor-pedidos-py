@@ -1,6 +1,7 @@
 """Script de prueba del paquete matematicas."""
 
 import matematicas
+# from matematicas import suma, resta, multiplicacion, division
 
 print(matematicas.suma(3, 2))
 print(matematicas.resta(3, 2))

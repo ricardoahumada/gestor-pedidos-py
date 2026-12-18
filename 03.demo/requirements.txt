@@ -1,0 +1,4 @@
+requests==2.31.0
+fastapi>=0.100.0
+# Para desarrollo
+pytest==7.4.0

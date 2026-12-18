@@ -1,4 +1,5 @@
 from paq_saludos.auxiliares import _es_nombre_valido
+import numpy as np
 
 def saluda(nombre):
     """Devuelve un saludo personalizado."""

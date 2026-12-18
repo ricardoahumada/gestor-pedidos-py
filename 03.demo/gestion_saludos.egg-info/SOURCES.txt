@@ -1,0 +1,9 @@
+pyproject.toml
+gestion_saludos.egg-info/PKG-INFO
+gestion_saludos.egg-info/SOURCES.txt
+gestion_saludos.egg-info/dependency_links.txt
+gestion_saludos.egg-info/top_level.txt
+paq_saludos/__init__.py
+paq_saludos/__main__.py
+paq_saludos/auxiliares.py
+paq_saludos/saludos.py
